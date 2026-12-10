@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://claudeshk.github.io/ofertas-tech/sitemap.xml
